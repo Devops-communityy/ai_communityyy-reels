@@ -1,0 +1,20 @@
+# Carousel: make a folder posts/<name>/ with the slides and this file as post.yaml
+#   posts/2026-12-02_terraform_drift/01.jpg
+#   posts/2026-12-02_terraform_drift/02.jpg
+#   posts/2026-12-02_terraform_drift/post.yaml
+#
+# Instagram needs JPEG (not PNG), up to 10 slides.
+# Facebook posts it as a multi-photo post; Threads as a carousel.
+
+caption: |
+  5 Terraform drift mistakes we see in every audit 👇
+
+  #terraform #devops
+
+media:
+  - 01.jpg
+  - 02.jpg
+  - 03.jpg
+
+platforms: [instagram, facebook, threads]
+publish_at: "2026-12-02 09:30"

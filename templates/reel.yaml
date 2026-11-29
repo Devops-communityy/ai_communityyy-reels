@@ -1,0 +1,30 @@
+# Copy next to your video as reels/<same-name>.yaml
+#   reels/2026-12-01_k8s_tip.mp4   <- the reel
+#   reels/2026-12-01_k8s_tip.jpg   <- cover (optional, auto-detected by name)
+#   reels/2026-12-01_k8s_tip.yaml  <- this file
+#
+# Merge to main and it publishes on the next run once publish_at has passed.
+
+caption: |
+  Your Instagram/Facebook caption here.
+
+  #devops #ai #aiengineering
+
+# Leave out to post to all three
+platforms: [instagram, facebook, threads]
+
+# Optional. No offset = Asia/Kolkata. Leave out to publish on the next run.
+publish_at: "2026-12-01 19:00"
+
+# true = never publish (park an idea in the repo)
+draft: false
+
+# Optional per-platform overrides
+threads:
+  text: |
+    Shorter Threads version (max 500 chars). Without this, the caption is cut at 500.
+# facebook:
+#   text: Different caption for Facebook
+# instagram:
+#   share_to_feed: true      # show the reel on the main grid
+#   thumb_offset_ms: 1500    # cover frame if no .jpg cover is present
